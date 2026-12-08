@@ -1,94 +1,67 @@
-<h1 align="center">Hi 👋, I'm Ali Mustafa</h1>
-<h3 align="center">Aspiring Full Stack Web Developer | Frontend Enthusiast</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ali%20Mustafa&fontSize=56&fontColor=ffffff&fontAlignY=36" alt="Ali Mustafa" width="100%"/>
+</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alimustafa905000-rgb&label=Profile%20Views&color=0e75b6&style=flat" alt="ali mustafa" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Full+Stack+Web+Developer;Frontend+Enthusiast;Turning+UI%2FUX+designs+into+websites" alt="Aspiring Full Stack Web Developer, Frontend Enthusiast"/>
 </p>
 
-
-# 🚀 About Me
-
--  Currently building **a modern University Website** and sharpening my frontend development skills.
--  Currently learning **React.js, Node.js, Express.js, MySQL, and Cloudinary**.
--  Open to collaborating on **Frontend Development** and **Open Source** projects.
--  Looking for guidance in **Backend Development** and **Full Stack Architecture**.
--  Ask me about **HTML, CSS, JavaScript, Bootstrap, Git, GitHub, SQL, and C++**.
--  Goal: Become a **Full Stack Web Developer** and build scalable, real-world web applications.
--  Fun fact: I love turning UI/UX designs into responsive, interactive websites.
-
- 
-
-# 🌐 Connect With Me
-
-<p align="left">
-<a href="https://facebook.com/YOUR-USERNAME" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" alt="Facebook"/>
-</a>
-<a href="https://instagram.com/aleemustafa0" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://linkedin.com/in/YOUR-USERNAME" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:alimustafa905000@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/>
-</a>
+<p align="center">
+  <a href="https://instagram.com/aleemustafa0"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:alimustafa905000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=alimustafa905000-rgb&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 </p>
 
- 
+## 🚀 About Me
 
-# 💻 Tech Stack
+- 🔭 Building **a modern university website** and sharpening my frontend skills
+- 🌱 Learning **React.js, Node.js, Express.js, MySQL and Cloudinary**
+- 🤝 Open to collaborating on **frontend** and **open source** projects
+- 🧭 Looking for guidance in **backend development** and **full stack architecture**
+- 💬 Ask me about **HTML, CSS, JavaScript, Bootstrap, Git, SQL and C++**
+- 🎯 Goal: become a **Full Stack Web Developer** and build scalable, real-world apps
 
-<p align="left">
-<img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS"/>
-<img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+## 📌 Featured Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| 🎓 [**UCP Rawalpindi Website**](https://github.com/alimustafa905000-rgb/Ucp-Rwp-website) | A modern university website | React, Vite, Tailwind CSS |
+| 🚗 [**Parking Management System**](https://github.com/alimustafa905000-rgb/DSA-SEM-PROJECT) | DSA semester project using stacks and queues | C++ |
+| ⚡ [**30 Days JavaScript Challenge**](https://github.com/alimustafa905000-rgb/30-Days-JavaScript-Challenge) | Daily mini projects: games, weather app, calculators and more | HTML, CSS, JavaScript |
+
+## 💻 Tech Stack
+
+**Languages and frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,js,html,css,bootstrap,tailwind" alt="C++, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS"/>
 </p>
 
----
+**Database and tools**
 
-# 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.shion.dev/api?username=alimustafa905000-rgb&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" height="165"/>
-  <img src="https://streak-stats.demolab.com/?user=alimustafa905000-rgb&theme=dark&hide_border=false" alt="GitHub Streak" height="165"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,figma" alt="MySQL, Git, GitHub, Figma"/>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=alimustafa905000-rgb&theme=dark&hide_border=false&count_private=false&layout=compact" alt="Top Languages" height="165"/>
+**Currently learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express" alt="React, Node.js, Express"/>
 </p>
 
- 
+## 📊 GitHub Stats
 
-# 🏆 GitHub Trophies
-
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=alimustafa905000-rgb&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=alimustafa905000-rgb&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=alimustafa905000-rgb&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" height="165"/>
 </p>
 
- 
-
-# ✍️ Random Dev Quote
-
-<p align="left">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=alimustafa905000-rgb&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
 </p>
 
- 
+<p align="center"><i>Thanks for stopping by. Feel free to connect and collaborate! 🚀</i></p>
 
-# 🔝 Top Contributed Repo
-
-<p align="left">
-  <img src="https://github-contributor-stats.vercel.app/api?username=alimustafa905000-rgb&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repo"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" alt="" width="100%"/>
 </p>
-
- 
-
-<p align="center"><i>Thanks for stopping by — feel free to connect and collaborate! 🚀</i></p>
-
- 
- 
