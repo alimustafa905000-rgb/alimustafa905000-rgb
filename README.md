@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Full+Stack+Web+Developer;Frontend+Enthusiast;Turning+UI%2FUX+designs+into+websites" alt="Aspiring Full Stack Web Developer, Frontend Enthusiast"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React+%7C+Node.js+%7C+Express+%7C+MySQL;Turning+UI%2FUX+designs+into+websites" alt="Full Stack Web Developer: React, Node.js, Express, MySQL"/>
 </p>
 
 <p align="center">
@@ -14,12 +14,13 @@
 
 ## 🚀 About Me
 
-- 🔭 Building **a modern university website** and sharpening my frontend skills
-- 🌱 Learning **React.js, Node.js, Express.js, MySQL and Cloudinary**
-- 🤝 Open to collaborating on **frontend** and **open source** projects
-- 🧭 Looking for guidance in **backend development** and **full stack architecture**
-- 💬 Ask me about **HTML, CSS, JavaScript, Bootstrap, Git, SQL and C++**
-- 🎯 Goal: become a **Full Stack Web Developer** and build scalable, real-world apps
+I'm a **Full Stack Web Developer** who builds web apps from the user interface to the database.
+
+- 🔭 Building **a modern university website**
+- 💻 Working with **React, Node.js, Express and MySQL**
+- 🤝 Open to **collaboration**, **open source** and new opportunities
+- 💬 Ask me about **JavaScript, React, Node.js, SQL and C++**
+- 🎯 Goal: build scalable, real-world apps
 
 ## 📌 Featured Projects
 
@@ -32,22 +33,22 @@
 
 ## 💻 Tech Stack
 
-**Languages and frontend**
+**Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,html,css,bootstrap,tailwind" alt="C++, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" alt="HTML, CSS, JavaScript, React, Bootstrap, Tailwind CSS"/>
 </p>
 
-**Database and tools**
+**Backend and database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,figma" alt="MySQL, Git, GitHub, Figma"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Node.js, Express, MySQL"/>
 </p>
 
-**Currently learning**
+**Languages and tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express" alt="React, Node.js, Express"/>
+  <img src="https://skillicons.dev/icons?i=cpp,git,github,figma" alt="C++, Git, GitHub, Figma"/>
 </p>
 
 ## 📊 GitHub Stats
