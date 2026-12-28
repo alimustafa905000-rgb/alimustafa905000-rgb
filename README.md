@@ -27,6 +27,7 @@
 |---|---|---|
 | 🎓 [**UCP Rawalpindi Website**](https://github.com/alimustafa905000-rgb/Ucp-Rwp-website) | A modern university website | React, Vite, Tailwind CSS |
 | 🚗 [**Parking Management System**](https://github.com/alimustafa905000-rgb/DSA-SEM-PROJECT) | DSA semester project using stacks and queues | C++ |
+| 🔋 [**PowerGap**](https://github.com/alimustafa905000-rgb/PowerGap) | Plans study and work around load-shedding | HTML, CSS, JavaScript |
 | ⚡ [**30 Days JavaScript Challenge**](https://github.com/alimustafa905000-rgb/30-Days-JavaScript-Challenge) | Daily mini projects: games, weather app, calculators and more | HTML, CSS, JavaScript |
 
 ## 💻 Tech Stack
@@ -58,6 +59,19 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=alimustafa905000-rgb&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
+</p>
+
+## 🐍 My Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alimustafa905000-rgb/alimustafa905000-rgb/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/alimustafa905000-rgb/alimustafa905000-rgb/output/snake.svg" alt="Snake eating my contribution graph" width="100%"/>
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alimustafa905000-rgb&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/>
 </p>
 
 <p align="center"><i>Thanks for stopping by. Feel free to connect and collaborate! 🚀</i></p>
